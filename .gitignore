@@ -1,0 +1,27 @@
+# Slides
+Algorithm/
+Data Structure/
+
+# Build folders
+bin/
+obj/
+
+# Compiled files
+*.exe
+*.o 
+*.obj
+*.dll
+*.a
+*.lib
+
+# Code::blocks generated files
+*.depend
+*.layout
+
+# Temporary files 
+*.Temporary
+*.bak
+
+# OS files
+Thumbs.sub
+.DS_Store
